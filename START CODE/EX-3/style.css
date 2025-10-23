@@ -1,0 +1,15 @@
+/* TODO */
+button{
+    color: white;
+    font-size: 1.5rem;
+    border:8px solid rgba(0, 0, 0, 0.358) ;
+    text-transform: uppercase;
+    padding: 20px 30px;
+    background-color: #FFBDBD;
+    border-radius: 30px;
+}
+/* TODO */
+button:hover{
+   background-color: #DD7BDF;
+    border-color: rgb(71, 38, 38);
+}

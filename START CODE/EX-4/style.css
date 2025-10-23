@@ -1,0 +1,35 @@
+div{
+    width: 300px;
+    border: 2px solid blue;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: gray;
+    padding: 30px 0 ;
+    border-radius: 5px;
+
+}
+img{
+    width: 150px;
+    border-radius: 50%;
+}
+h1{
+    color: rgb(77, 77, 77);
+}
+header{
+    line-height: 5px;
+}
+
+p,h1{
+    text-align: center;
+}
+button{
+    padding: 10px 50px ;
+    border-radius: 20px;
+    background-color: transparent;
+    border: 2px solid gray;
+}
+button:hover{
+    background-color:black;
+    color: white;
+}
